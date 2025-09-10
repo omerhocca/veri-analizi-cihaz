@@ -1,0 +1,13 @@
+00_notes → kendi notların
+
+01_data_raw → ham veriler (mesela malzeme listesi Excel dosyası)
+
+02_data_clean → temizlenmiş (düzenlenmiş) veriler
+
+03_notebooks → Jupyter defterleri (hafta1.ipynb gibi)
+
+04_src → Python betiklerin (fonksiyon.py gibi)
+
+05_reports → raporlar (Word, PDF, Excel)
+
+06_dashboards → görsel panolar (Power BI, Tableau dosyaları)
